@@ -10,3 +10,4 @@ Department: Project Management Office
 | 101     | Laptop    | 5        | Available |
 | 102     | Monitor   | 3        | Available |
 | 103     | Keyboard  | 5        | Available |
+| 104     | Mouse     | 10       | Available |

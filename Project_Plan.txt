@@ -1,0 +1,17 @@
+PMO OFFICE PROJECT PLAN
+
+Project: DevOps Lab 1
+Department: Project Management Office
+
+Objectives:
+1. Maintain centralized inventory records.
+2. Track project resources and activities.
+3. Synchronize updates using Git and GitHub.
+
+Project Activities:
+1. Create the central GitHub repository.
+2. Clone the repository to the local machine.
+3. Update inventory and planning documents.
+4. Commit and push changes to GitHub.
+
+Status: In Progress
